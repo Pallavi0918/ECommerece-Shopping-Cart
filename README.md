@@ -3,28 +3,6 @@ Intro..
 -----
 This project is based on Online Shopping App using Java, Spring, SpringBoot, MySQL and Hibernate. There are 6 model classes in the project User, Customer, Address, Product, Cart and Order. The main goal of this project is to create a series of backend API’s so that the user can access the functionalities of the various types of functions of the models just like the functionalities one can get while shopping from any online website. This members responsible for the completion of this project are :
 
-1. Tuhin Saikh  (User functionalities)
------------
-
-2. Animesh Roy (Customer functionalities)
------------
-
-3. Sampanna Chatterjee (Address functionalities)
--------------------
-
-4. Sourav Dhawa (Order functionalities)
-------------
-
-5. Shubham Mishra (Cart functionalities)
---------------
-
-6. Chandankumar Surendra Mourya (Product functionalities)
-----------------------------
-
-Entity Relationship Diagram
----------------------------
-
-![Annotation 2022-08-17 114603](https://user-images.githubusercontent.com/101566519/185047965-4bca8f2f-a99b-42bb-98e9-ecd71934242e.png)
 
 Tech Stacks & Tools Used 
 ------------------------
